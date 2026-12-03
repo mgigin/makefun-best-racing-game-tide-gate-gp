@@ -19,3 +19,6 @@ const dossier = buildDossier(here, {
 });
 writeFileSync(join(out, 'dossier.json'), dossier);
 console.log('TIDE GATE GP: game, screenshots and dossier written to', out);
+
+// TIDE GATE GP dossier note: final-lap causeway sprint, six flood gates,
+// water 2.2m rising past the 2.4m deck, seven rivals, lap 3 of 3.
