@@ -25,3 +25,9 @@ Open `game/index.html` in a browser (static files, no build, no external assets)
 HUD: position and standings with gaps (left), tide gauge against the 2.4 m
 deck line, sector times and causeway minimap (right), LAP 3/3 (bottom-left),
 speed in km/h (bottom-right), gate countdown (top-right).
+
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/mgigin/makefun-best-racing-game-tide-gate-gp/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/mgigin/makefun-best-racing-game-tide-gate-gp/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+Bounty: https://make.fun/bounty/best-racing-game-20261202-2000
